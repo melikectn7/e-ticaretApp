@@ -1,0 +1,49 @@
+﻿@{
+    ViewData["Title"] = "Geliştirici Pazarı - Hoş Geldiniz";
+}
+
+<div class="container text-center my-5 animate-fade-in">
+    <div class="mb-5 py-3">
+        <h1 class="display-3 fw-extrabold text-dark mb-2">
+            <span class="text-primary">Dev</span>Gear
+        </h1>
+        <div class="h5 fw-light text-secondary tracking-widest text-uppercase">
+            Geliştiriciler İçin Sınır Tanımayan C2C Ekipman Pazarı
+        </div>
+    </div>
+
+    <div class="row justify-content-center gap-4 mt-4">
+        <div class="col-md-5 shadow p-5 rounded-4 bg-white border border-2 border-primary-subtle card-hover">
+            <div class="fs-1 mb-3">🛒</div>
+            <h3 class="fw-bold text-primary mb-3">Ekipman Arıyorum</h3>
+            <p class="text-muted small">Kurulumunu güçlendir. En temiz mekanik klavyeleri, ergonomik mouse'ları ve profesyonel monitörleri hemen keşfet.</p>
+            <a asp-controller="Product" asp-action="Index" class="btn btn-primary btn-lg w-100 rounded-pill mt-4 shadow-sm fw-bold">Vitrini İncele</a>
+        </div>
+
+        <div class="col-md-5 shadow p-5 rounded-4 bg-white border border-2 border-success-subtle card-hover">
+            <div class="fs-1 mb-3">💰</div>
+            <h3 class="fw-bold text-success mb-3">İlan Vermek İstiyorum</h3>
+            <p class="text-muted small">Donanımını nakite çevir. İhtiyaç fazlası geliştirici ekipmanlarını saniyeler içinde ilana koy, topluluğa ulaştır.</p>
+            <a asp-controller="Product" asp-action="Create" class="btn btn-success btn-lg w-100 rounded-pill mt-4 shadow-sm fw-bold">İlan Oluştur</a>
+        </div>
+    </div>
+</div>
+
+<style>
+    body {
+        background-color: #f8f9fa;
+    }
+    .card-hover {
+        transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+    .card-hover:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 14px 28px rgba(0,0,0,0.1), 0 10px 10px rgba(0,0,0,0.08) !important;
+    }
+    .tracking-widest {
+        letter-spacing: 0.15em;
+    }
+    .fw-extrabold {
+        font-weight: 800;
+    }
+</style>
